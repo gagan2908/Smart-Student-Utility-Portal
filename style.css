@@ -1,0 +1,238 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+    min-height: 100vh;
+    color: white;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.landing-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-card,
+.form-card {
+    width: 420px;
+    max-width: 95%;
+    padding: 30px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.hero-card h1 {
+    margin-bottom: 10px;
+}
+
+.hero-card p {
+    margin-bottom: 25px;
+}
+
+.home-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+input,
+button,
+select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+}
+
+button,
+.nav-btn,
+.small-link-btn {
+    display: inline-block;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: bold;
+    background: white;
+    color: #333;
+    transition: transform 0.3s ease, background 0.3s ease;
+    text-align: center;
+}
+
+button:hover,
+.nav-btn:hover,
+.small-link-btn:hover {
+    transform: scale(1.04);
+    background: #e8e8e8;
+}
+
+.nav-btn {
+    width: 160px;
+    padding: 12px 20px;
+    border-radius: 8px;
+}
+
+.small-link-btn {
+    width: 180px;
+    padding: 12px 20px;
+    border-radius: 8px;
+    margin-top: 5px;
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+.top-bar h1 {
+    margin: 0;
+    text-align: left;
+}
+
+.top-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.dark-btn,
+.logout-btn {
+    width: auto;
+    padding: 10px 16px;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    padding: 20px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+.card h2 {
+    margin-top: 0;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+li {
+    background: rgba(255, 255, 255, 0.2);
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 10px;
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+li button {
+    width: auto;
+    padding: 8px 12px;
+    margin: 0;
+}
+
+.weather-card {
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.2);
+    text-align: left;
+}
+
+.big-text {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.dark-mode {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+}
+
+.dark-mode .hero-card,
+.dark-mode .form-card,
+.dark-mode .card,
+.dark-mode li,
+.dark-mode .weather-card {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+}
+
+.dark-mode input,
+.dark-mode select,
+.dark-mode button,
+.dark-mode .nav-btn,
+.dark-mode .small-link-btn {
+    background: #2f2f2f;
+    color: white;
+    border: 1px solid #666;
+}
+
+.dark-mode button:hover,
+.dark-mode .nav-btn:hover,
+.dark-mode .small-link-btn:hover {
+    background: #444;
+}
+
+@media (max-width: 768px) {
+    .top-bar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .top-bar h1 {
+        text-align: center;
+    }
+
+    .top-buttons {
+        justify-content: center;
+    }
+}

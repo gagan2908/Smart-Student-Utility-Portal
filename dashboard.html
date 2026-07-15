@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="initializeDashboard()">
+
+    <div class="top-bar">
+        <h1>Smart Student Dashboard</h1>
+        <div class="top-buttons">
+            <button class="dark-btn" onclick="toggleDarkMode()">Toggle Dark Mode</button>
+            <button class="logout-btn" onclick="logoutUser()">Logout</button>
+        </div>
+    </div>
+
+    <div class="dashboard-grid">
+
+        <div class="card">
+            <h2>Calculator</h2>
+            <input type="text" id="calc" placeholder="Enter expression like 5+3*2">
+            <button onclick="calculate()">Calculate</button>
+        </div>
+
+        <div class="card">
+            <h2>To-Do List</h2>
+            <input type="text" id="task" placeholder="Enter task">
+            <button onclick="addTask()">Add Task</button>
+            <ul id="list"></ul>
+        </div>
+
+        <div class="card">
+            <h2>Digital Clock</h2>
+            <p id="clock" class="big-text"></p>
+            <p id="dateText"></p>
+        </div>
+
+        <div class="card">
+            <h2>Weather Checker</h2>
+            <input type="text" id="city" placeholder="Enter city name">
+            <button onclick="getWeather()">Check Weather</button>
+            <div id="weatherResult"></div>
+        </div>
+
+        <div class="card">
+            <h2>Unit Converter</h2>
+            <input type="number" id="unitValue" placeholder="Enter value">
+
+            <select id="conversionType">
+                <option value="cmToM">Centimeter to Meter</option>
+                <option value="mToCm">Meter to Centimeter</option>
+                <option value="kgToG">Kilogram to Gram</option>
+                <option value="gToKg">Gram to Kilogram</option>
+                <option value="cToF">Celsius to Fahrenheit</option>
+                <option value="fToC">Fahrenheit to Celsius</option>
+            </select>
+
+            <button onclick="convertUnit()">Convert</button>
+            <p id="conversionResult"></p>
+        </div>
+
+        <div class="card">
+            <h2>Welcome</h2>
+            <p id="welcomeUser"></p>
+            <p>This portal helps students manage daily tasks and utilities in one place.</p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
